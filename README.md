@@ -12,15 +12,10 @@
 3. `Создайте Item который будет собирать информацию об загрузке CPU в процентах`
 4. `Создайте Item который будет собирать информацию об загрузке RAM в процентах`
 
+<img width="2560" height="896" alt="image" src="https://github.com/user-attachments/assets/e7a7680d-6957-4a9a-ad3b-6b570c1172c2" />
+<img width="2560" height="233" alt="image" src="https://github.com/user-attachments/assets/bf41d8d9-a035-4c63-9e81-4cd820baa0c6" />
 
 
-
-
-тут код
-```
-тут код
-```
----
 
 ### Задание 2
 
@@ -49,6 +44,13 @@
 
 1. `Прикрепите в файл README.md скриншот страницы хостов, где будут видны привязки шаблонов с названиями «Задание 2-3». Хосты должны иметь зелёный статус подключения`
 
+<img width="1060" height="689" alt="image" src="https://github.com/user-attachments/assets/d02947dd-91e9-4cc7-adf4-f16ec56af6c9" />
+<img width="1086" height="688" alt="image" src="https://github.com/user-attachments/assets/cbf34de4-a34b-4353-8abb-2a4bae62b477" />
+<img width="1451" height="114" alt="image" src="https://github.com/user-attachments/assets/340e6427-db3f-494e-bad1-950bd25ed984" />
+
+
+
+
 ### Задание 4
 
 `Создайте свой кастомный дашборд.`
@@ -61,6 +63,9 @@
 `Требования к результату`
 
 1. `Прикрепите в файл README.md скриншот дашборда с названием «Задание 4»`
+
+<img width="1458" height="850" alt="image" src="https://github.com/user-attachments/assets/6d55471f-8f77-4b03-8e15-13c74781d178" />
+
 
 
 

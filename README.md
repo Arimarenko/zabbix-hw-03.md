@@ -64,7 +64,8 @@
 
 1. `Прикрепите в файл README.md скриншот дашборда с названием «Задание 4»`
 
-<img width="1458" height="850" alt="image" src="https://github.com/user-attachments/assets/6d55471f-8f77-4b03-8e15-13c74781d178" />
+<img width="1469" height="862" alt="image" src="https://github.com/user-attachments/assets/a5b31373-e93c-403d-a43c-0c88f9ce683d" />
+
 
 
 
